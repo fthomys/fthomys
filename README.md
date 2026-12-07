@@ -8,7 +8,7 @@ I make the most random stuff.
 
 </div>
 
-- Working at [@NETWAYS](https://github.com/NETWAYS)
+- Working at [@NETWAYS](https://github.com/NETWAYS) as a Junior Consultant, mainly Monitoring and Automating
 - Big fan of the most random stuff like Recompilations of old games
 - Fun fact: my most starred project is a 2FA app. My least serious one is a Minecraft plugin that makes a horse walk up to you and ring a bell. :P
 
