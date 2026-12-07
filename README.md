@@ -30,7 +30,7 @@ Old games recompiled from their original executable to C. A small runtime stands
 <summary>More random stuff</summary>
 <br>
 
-- Games and mods: [Assassin's Creed II Rich Presence](https://github.com/fthomys/AssassinsCreed2-Rich-Presence), [tetromino](https://github.com/fthomys/tetromino), [3ds-playcoin-tool](https://github.com/fthomys/3ds-playcoin-tool), [HorseAlert](https://github.com/fthomys/HorseAlert)
+- Games and mods: [Assassin's Creed II Rich Presence](https://github.com/fthomys/AssassinsCreed2-Rich-Presence), [3ds-playcoin-tool](https://github.com/fthomys/3ds-playcoin-tool), [HorseAlert](https://github.com/fthomys/HorseAlert)
 - Tools: [jellyunwatch](https://github.com/fthomys/jellyunwatch), [SnowflakeLib](https://github.com/fthomys/SnowflakeLib), [vscode-theme-nocturne](https://github.com/fthomys/vscode-theme-nocturne)
 
 </details>
