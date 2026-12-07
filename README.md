@@ -17,7 +17,7 @@ I make the most random stuff.
 Old games recompiled from their original executable to C. A small runtime stands in for the old hardware, no emulator involved.
 
 - [ReSettlered II](https://github.com/fthomys/ReSettlered2): The Settlers II Gold Edition (DOS, 1997) on Windows, macOS, Linux and, in an early build, Android
-- ReSettlered II: The Settlers IV Gold Edition. Not public yet
+- ReSettlered IV: The Settlers IV Gold Edition. Not public yet
 
 ## Projects
 
