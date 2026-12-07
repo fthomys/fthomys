@@ -21,8 +21,9 @@ Old games recompiled from their original executable to C. A small runtime stands
 
 ## Projects
 
-- [tokn](https://github.com/tokn-authenticator/tokn): 2FA authenticator for Android. Your codes stay encrypted on the device, no account needed. On [F-Droid](https://f-droid.org/app/me.diamondforge.tokn) and [Google Play](https://play.google.com/store/apps/details?id=me.diamondforge.tokn).
+- [Tokn](https://github.com/tokn-authenticator/tokn): 2FA authenticator for Android. Your codes stay encrypted on the device, no account needed. On [F-Droid](https://f-droid.org/app/me.diamondforge.tokn) and [Google Play](https://play.google.com/store/apps/details?id=me.diamondforge.tokn).
 - [Horizon](https://horizon-bot.me): temporary voice channels for Discord
+- [bumped.gg](https://bumped.gg): Server and Bot list for Discord
 - [Mako](https://github.com/fthomys/Mako): self-hosted link page, like Linktree
 - [icingaweb2-module-hcloud](https://github.com/fthomys/icingaweb2-module-hcloud): your Hetzner Cloud projects inside Icinga Web 2
 
