@@ -37,5 +37,5 @@ Old games recompiled from their original executable to C. A small runtime stands
 </details>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,c,cpp,cs,go,rust,ts,php,py,java" alt="Kotlin, C, C++, C#, Go, Rust, TypeScript, PHP, Python, Java" height="48">
+  <img src="https://skillicons.dev/icons?i=kotlin,cs,go,ts,py,java" alt="Kotlin, C#, Go, TypeScript, Python, Java" height="48">
 </p>
